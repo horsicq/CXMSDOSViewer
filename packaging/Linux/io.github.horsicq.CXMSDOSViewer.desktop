@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=CXMSDOSViewer
+GenericName=Binary Viewer
+Comment=MS-DOS (MZ executable) viewer: console, terminal and native GUI
+Exec=cxmsdosviewer-gui %f
+Icon=cxmsdosviewer
+Terminal=false
+Categories=Development;Utility;
+StartupWMClass=CXMSDOSViewer
